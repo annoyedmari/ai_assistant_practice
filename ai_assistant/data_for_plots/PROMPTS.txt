@@ -1,0 +1,11 @@
+data.csv: 
+
+Build a line graph based on the uploaded table. There should be a "Date" on the X-axis, and "Revenue" on the Y-axis. Make the graph line red, add a grid and label the axes. Name the graph "Revenue change by date"
+
+marketing.csv:
+
+Build a multi-line graph based on the uploaded table. X-axis should be 'Month'. Plot two lines: 'Sales' in blue and 'Marketing' in orange. Add a grid, labels, chart title and enable the legend so we can see which line is which.
+
+weather.csv:
+
+Create a bar chart based on this table. Use 'Year' for X-axis and 'Temperature' for Y-axis. Make the bars skyblue with darkblue edges. Title the chart 'Global warming by year' and add grid lines only for the Y-axis.
